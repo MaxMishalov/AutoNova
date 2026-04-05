@@ -1,0 +1,40 @@
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff;color:#222;line-height:1.6}
+header{background:#1f1f1f;color:#fff;padding:18px 8%}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:28px;font-weight:700;color:#e53935}
+.logo span{color:#fff}
+.menu a{color:#fff;text-decoration:none;margin-left:24px;font-weight:600}
+.menu a:hover,.btn:hover{opacity:.85}
+.hero{padding:90px 8%;background:linear-gradient(135deg,#fff,#d9d9d9);display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.hero-text{max-width:600px}
+.hero h1{font-size:52px;margin-bottom:20px}
+.hero p{font-size:20px;color:#555;margin-bottom:28px}
+.btn{display:inline-block;background:#e53935;color:#fff;padding:14px 26px;border-radius:8px;text-decoration:none;font-weight:700;margin-right:12px;margin-top:10px}
+.section{padding:70px 8%}
+.section h2{font-size:36px;margin-bottom:30px;text-align:center}
+.features,.services-grid,.cars-grid,.filters{display:grid;gap:24px}
+.features,.services-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:#f3f3f3;border-radius:14px;padding:24px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.card h3{margin-bottom:14px;color:#e53935}
+.filters{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-bottom:35px}
+.filters select,.filters input{padding:12px;border:1px solid #ccc;border-radius:8px;background:#fff}
+.cars-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.car-card{background:#fff;border:1px solid #ddd;border-radius:14px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.car-card img{width:100%;height:220px;object-fit:cover}
+.car-content{padding:20px}
+.price{font-size:28px;font-weight:700;color:#e53935;margin:10px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tag{background:#e5e5e5;padding:6px 10px;border-radius:999px;font-size:13px}
+footer{background:#1f1f1f;color:#fff;padding:24px 8%;margin-top:60px;text-align:center}
+.contacts{margin-top:20px}
+.contacts a{display:inline-block;margin:0 10px;color:#fff;text-decoration:none;background:#e53935;padding:10px 16px;border-radius:8px}
+.page-title{padding:70px 8%;background:#ededed;text-align:center}
+.page-title h1{font-size:46px}
+@media(max-width:768px){
+.hero h1{font-size:38px}
+.page-title h1{font-size:34px}
+nav{flex-direction:column;gap:16px}
+.menu a{margin:0 12px}
+}
